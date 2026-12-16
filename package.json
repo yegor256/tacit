@@ -18,7 +18,7 @@
     "grunt-sass-lint": "0.2.4",
     "load-grunt-tasks": "5.1.0",
     "npm": "12.2.3",
-    "sass": "^1.108.2"
+    "sass": "^1.109.0"
   },
   "files": [
     "dist",
